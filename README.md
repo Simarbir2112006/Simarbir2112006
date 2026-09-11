@@ -13,11 +13,11 @@
 ## About Me
 
 - 🎓 BE in **Artificial Intelligence & Machine Learning** @ Thapar Institute of Engineering and Technology — graduating May 2028
-- 💼 **Research Intern @ TIET-UQ Centre of Excellence in Data Science & AI** *(June 2026 – Present)*
+- 💼 **Research Intern @ TIET-UQ Centre of Excellence in Data Science & AI** *(June 2026 – July 2026)*
 - 💼 **Research Intern @ TIET × Imperial College London** — SCALED project *(Dec 2025 – Mar 2026)*
 - 🔭 Currently building: **MediCore** — a real-time clinical backend (Kafka, Redis, TimescaleDB, FastAPI)
-- 🌱 Currently learning: **System Design, DSA, Backend Engineering**
-- 🏆 Kaggle Notebooks Expert — Top 1.35% (842 / 62,335)
+- 🌱 Currently learning: **DSA, Backend Engineering**
+- 🏆 Kaggle Notebooks Expert — Top 1.35% (832 / 62,335)
 - 📍 Punjab, India
 
 ---
@@ -55,14 +55,14 @@
 
 ## Experience
 
-### 🔬 Research Intern — TIET-UQ Centre of Excellence in Data Science & AI *(June 2026 – Present)*
-- Inverse-uncertainty-weighted ensemble (ProMP, GMR, GPR, KRR) outperforming KMP on all 26 shapes of the LASA benchmark
-- LOO-CV evaluation framework across 6 models and 3 metrics; revealed 8× smoothness divergence invisible to accuracy metrics alone
-- Paper in preparation: *Learning from Demonstration for Delta Robot*
+### 🔬 Research Intern — TIET-UQ Centre of Excellence in Data Science & AI *(June 2026 – July 2026)*
+- Developed a **4-stage preprocessing pipeline** for cleaning and standardizing human-demonstrated robotic trajectories
+- Implemented and evaluated **6 trajectory-learning models** using LOO cross-validation for accuracy, shape similarity, and motion smoothness
+- Developed a **4-model uncertainty-weighted ensemble** to combine complementary trajectory predictions and improve motion smoothness
 
 ### 🔬 Research Intern — TIET × Imperial College London *(Dec 2025 – Feb 2026)*
-- SCALED project: reproduced and validated a 3D autoencoder surrogate model compressing CFD simulation data into latent representations
-- Diagnosed and resolved config-level checkpoint failures and tensor shape mismatches across the reconstruction pipeline
+- SCALED project: Diagnosed and resolved a config-level checkpoint resumption failure, a float-index bug, and tensor shape mismatches across subdomain, latent, and global dimensions in the reconstruction pipeline
+- Compared qualitative outputs of regression vs diffusion surrogate models, documenting stability, geometry adherence, and stochasticity tradeoffs
 
 ---
 
