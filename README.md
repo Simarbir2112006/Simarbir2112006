@@ -1,9 +1,14 @@
+
 <div align="center">
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=3B82F6&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Simarbir+Singh+Sandhu+%F0%9F%91%8B;BE+AI%2FML+%40+TIET+'28;SDE+%7C+ML+Engineer+%7C+DSA" alt="Typing SVG" /></a>
+# Simarbir Singh Sandhu
 
-<br/>
+**Software Engineering · Backend Systems · Applied AI/ML**
 
+BE Artificial Intelligence & Machine Learning @ TIET '28
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/simarbir-singh-sandhu/)
+[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://www.kaggle.com/simarbirsinghsandhu)
 ![Profile Views](https://komarev.com/ghpvc/?username=Simarbir2112006&color=3b82f6&style=flat-square)
 
 </div>
@@ -12,109 +17,147 @@
 
 ## About Me
 
-- 🎓 BE in **Artificial Intelligence & Machine Learning** @ Thapar Institute of Engineering and Technology — graduating May 2028
-- 💼 **Research Intern @ TIET-UQ Centre of Excellence in Data Science & AI** *(June 2026 – July 2026)*
-- 💼 **Research Intern @ TIET × Imperial College London** — SCALED project *(Dec 2025 – Mar 2026)*
-- 🔭 Currently building: **MediCore** — a real-time clinical backend (Kafka, Redis, TimescaleDB, FastAPI)
-- 🌱 Currently learning: **DSA, Backend Engineering**
-- 🏆 Kaggle Notebooks Expert — Top 1.35% (832 / 62,335)
-- 📍 Punjab, India
+I'm an AI/ML undergraduate at Thapar Institute of Engineering and Technology, interested in building reliable software systems at the intersection of backend engineering and machine learning.
+
+My work spans full-stack applications, event-driven architectures, applied AI and academic research.
+
+- Research experience with TIET-UQ and TIET × Imperial College London
+- Kaggle Notebooks Expert — Top 1.35% globally
+- LeetCode Contest Rating — 1653
+- Currently exploring system design, backend engineering and applied AI
+- Graduating May 2028
 
 ---
 
-## Tech Stack
+## Selected Projects
 
-### Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+### [Unified Campus Management System](https://github.com/Simarbir2112006/unified-campus-tiet)
 
-### Backend & Systems
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apache-kafka&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+**Primary Developer · Team Project** | [Live Application](https://ucms-tiet.vercel.app)
 
-### Machine Learning & AI
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![LightGBM](https://img.shields.io/badge/LightGBM-02569B?style=for-the-badge&logo=lightgbm&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-189AB4?style=for-the-badge&logo=xgboost&logoColor=white)
-![SHAP](https://img.shields.io/badge/SHAP-FF6B6B?style=for-the-badge&logo=python&logoColor=white)
+A full-stack campus management platform for students, faculty and administrators at TIET.
 
-### Data & Visualization
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+- Faculty directory with 413 professor profiles and 59 student societies
+- Appointment booking with multi-stage negotiation and scheduling workflows
+- Automated timetable processing with version-controlled publishing
+- Role-based authentication, audit logging and cloud-backed file storage
+- Containerised development and cloud deployment
+
+`React` `FastAPI` `PostgreSQL` `SQLAlchemy` `Docker` `Neon` `Supabase`
+
+### [ShieldCheck](https://github.com/Simarbir2112006/shieldcheck)
+
+**Applied AI · Cybersecurity** | [Live Application](https://shieldcheck-lime.vercel.app)
+
+An explainable phishing and scam detection system designed for small businesses in India.
+
+- Four-layer detection pipeline integrating ML, threat intelligence and LLM analysis
+- LightGBM classification using 18 URL-level features
+- Adaptive signal weighting and risk-score calibration
+- SHAP-based feature attribution and human-readable verdicts
+- Automated pipeline testing and cloud deployment
+
+`FastAPI` `LightGBM` `Gemini` `SHAP` `VirusTotal` `Google Safe Browsing`
+
+### [MediCore](https://github.com/Simarbir2112006/medicore)
+
+**Distributed Systems · Backend Engineering**
+
+An event-driven clinical monitoring backend that simulates real-time hospital data infrastructure.
+
+- Kafka-based patient vitals ingestion and asynchronous processing
+- Real-time anomaly detection and Redis-backed alert management
+- TimescaleDB for time-series data persistence
+- JWT-secured REST and WebSocket APIs
+- LLM-powered clinical assistant and Docker Compose orchestration
+
+`Kafka` `Redis` `TimescaleDB` `FastAPI` `Docker` `Groq`
+
+### [PulseAI](https://github.com/Simarbir2112006/pulseai-hackmol)
+
+**HackMol 7.0 · AI Pipeline Developer**
+
+An autonomous financial market intelligence system for real-time sentiment monitoring and anomaly detection.
+
+- FinBERT-based financial sentiment analysis
+- Hybrid Z-score and Isolation Forest anomaly detection
+- Autonomous agent loop and LLM-generated market briefs
+- Price forecasting and automated Telegram alerts
+
+`FinBERT` `Prophet` `Scikit-learn` `Llama 3` `FastAPI`
+
+### [NSW Electricity Demand Forecasting](https://github.com/Simarbir2112006/electricity-demand-forecasting-nsw)
+
+**Applied Machine Learning · Time-Series Forecasting**
+
+A hybrid Ridge and LightGBM forecasting pipeline for half-hourly electricity demand.
+
+- Fourier seasonality, lag features and rolling-window statistics
+- SHAP-based model interpretation
+- 10.4% test RMSE reduction over baseline
+- Test R² of 0.855
+
+`Python` `LightGBM` `Scikit-learn` `Statsmodels` `SHAP`
 
 ---
 
-## Experience
+## Research Experience
 
-### 🔬 Research Intern — TIET-UQ Centre of Excellence in Data Science & AI *(June 2026 – July 2026)*
-- Developed a **4-stage preprocessing pipeline** for cleaning and standardizing human-demonstrated robotic trajectories
-- Implemented and evaluated **6 trajectory-learning models** using LOO cross-validation for accuracy, shape similarity, and motion smoothness
-- Developed a **4-model uncertainty-weighted ensemble** to combine complementary trajectory predictions and improve motion smoothness
+### TIET-UQ Centre of Excellence in Data Science & AI
 
-### 🔬 Research Intern — TIET × Imperial College London *(Dec 2025 – Feb 2026)*
-- SCALED project: Diagnosed and resolved a config-level checkpoint resumption failure, a float-index bug, and tensor shape mismatches across subdomain, latent, and global dimensions in the reconstruction pipeline
-- Compared qualitative outputs of regression vs diffusion surrogate models, documenting stability, geometry adherence, and stochasticity tradeoffs
+**Research Intern | June 2026 – July 2026**
 
----
+- Developed a four-stage preprocessing pipeline for human-demonstrated robotic trajectories.
+- Implemented and evaluated six trajectory-learning models using leave-one-out cross-validation.
+- Developed a four-model uncertainty-weighted ensemble to combine complementary trajectory predictions and improve motion smoothness.
 
-## 🚀 Featured Projects
+### TIET × Imperial College London
 
-### 🏥 [MediCore — Real-Time Clinical Backend](https://github.com/Simarbir2112006/medicore) *(in progress)*
-Production-grade backend system for real-time patient vitals monitoring.
-- Kafka-based vitals ingestion over WebSocket with asyncio consumer worker pool
-- Redis alert engine with TTL-based priority queuing
-- TimescaleDB hypertable for time-series vitals storage
-- JWT-secured FastAPI gateway, fully containerised with docker-compose
+**Research Intern | SCALED Project | December 2025 – March 2026**
 
-### ⚡ [PulseAI — Financial Sentiment & Alert System](https://github.com/Simarbir2112006/pulseai-hackmol)
-Built at HackMol 7.0, NIT Jalandhar. Multi-source signal aggregation with real-time alerting.
-- FinBERT sentiment across 6 data streams + hybrid anomaly detection (Z-score + Isolation Forest)
-- Prophet price forecasting with auto-generated briefs via Llama 3
-- Live Streamlit dashboard + real-time Telegram alerts
-
-### 🔋 [Energy Demand Forecasting — NSW 2018–2023](https://github.com/Simarbir2112006/electricity-demand-forecasting-nsw)
-Hybrid Ridge + LightGBM pipeline over 95k+ half-hourly demand records.
-- Fourier seasonality, lag, and rolling-window feature engineering
-- **13% RMSE reduction vs baseline | R² 0.85**
+- Diagnosed checkpoint resumption failures, indexing bugs and tensor dimensionality mismatches in the reconstruction pipeline.
+- Evaluated regression and diffusion surrogate model outputs, documenting stability, geometry adherence and stochasticity trade-offs.
 
 ---
 
-## GitHub Stats
+## Technical Skills
+
+| Domain | Technologies |
+|---|---|
+| Languages | Python, C++, SQL, JavaScript |
+| Backend | FastAPI, SQLAlchemy, SQLModel, Pydantic |
+| Frontend | React, Vite, Tailwind CSS |
+| Systems & Databases | Kafka, Redis, PostgreSQL, TimescaleDB |
+| Machine Learning | PyTorch, TensorFlow, Scikit-learn, LightGBM, XGBoost, SHAP |
+| Data & Applied AI | Pandas, NumPy, Streamlit, Gemini, Groq, FinBERT |
+| Infrastructure | Docker, Linux, Git, Alembic |
+| Cloud & Testing | Render, Vercel, Neon, Supabase, Pytest |
+
+---
+
+## Achievements
+
+- **Kaggle Notebooks Expert** — Top 1.59% globally (904 / 56,849)
+- **LeetCode** — Contest Rating: 1653
+- **CS50x** — Harvard University's Introduction to Computer Science
+- **Cisco Networking Academy** — Data Analytics Essentials
+
+---
+
+## GitHub Activity
 
 <div align="center">
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=Simarbir2112006&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
 
-</div>
-
-<div align="center">
-
-[![Simarbir's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Simarbir2112006&theme=tokyo-night)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-</div>
-
----
-
-## Connect
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/simarbir-singh-sandhu/)
-[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/simarbirsinghsandhu)
+[![GitHub Activity](https://github-readme-activity-graph.vercel.app/graph?username=Simarbir2112006&theme=tokyo-night&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 </div>
 
 ---
 
 <div align="center">
-<i>Undergrad building real things.</i>
+
+*Undergrad building real things.*
+
 </div>
