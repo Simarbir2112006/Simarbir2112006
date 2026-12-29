@@ -9,6 +9,7 @@ BE Artificial Intelligence & Machine Learning @ TIET '28
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/simarbir-singh-sandhu/)
 [![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://www.kaggle.com/simarbirsinghsandhu)
+[![Piercroft](https://img.shields.io/badge/Piercroft-202038?style=flat-square)](https://piercroft.com)
 ![Profile Views](https://komarev.com/ghpvc/?username=Simarbir2112006&color=3b82f6&style=flat-square)
 
 </div>
@@ -21,6 +22,8 @@ I'm an AI/ML undergraduate at Thapar Institute of Engineering and Technology, in
 
 My work spans full-stack applications, event-driven architectures, applied AI and academic research.
 
+- Creator of [Gait](https://github.com/Simarbir2112006/gait), an open-source checkup for Claude Code habits
+- Building websites and software as [Piercroft](https://piercroft.com)
 - Research experience with TIET-UQ and TIET × Imperial College London
 - Kaggle Notebooks Expert — Top 1.35% globally
 - LeetCode Contest Rating — 1653
@@ -30,6 +33,22 @@ My work spans full-stack applications, event-driven architectures, applied AI an
 ---
 
 ## Selected Projects
+
+### [Gait](https://github.com/Simarbir2112006/gait)
+
+**Creator · Open-Source Developer Tool** | [![Stars](https://img.shields.io/github/stars/Simarbir2112006/gait?style=flat-square&color=f37739&labelColor=202038)](https://github.com/Simarbir2112006/gait/stargazers)
+
+<a href="https://github.com/Simarbir2112006/gait"><img src="https://raw.githubusercontent.com/Simarbir2112006/gait/main/docs/assets/banner.svg" alt="Gait. Make every session count." width="100%"></a>
+
+A private checkup for Claude Code habits: up to three things to change, then a comparison of weeks to see whether they changed.
+
+- Finds unchanged retries, repeated reads, oversized output and overlapping subagents
+- Runs offline in one Python file, with no dependencies and no model calls
+- Token totals matched ccusage exactly over 28 days of real use
+- Privacy tests plant fake secrets and fail if any reach the report
+- Tested on Windows, macOS and Linux in CI
+
+`Python` `CLI` `GitHub Actions` `Claude Code`
 
 ### [Unified Campus Management System](https://github.com/Simarbir2112006/unified-campus-tiet)
 
